@@ -51,8 +51,8 @@ importers:
         specifier: ^2.31.0
         version: 2.32.0(@typescript-eslint/parser@8.73.0(eslint@9.39.5)(typescript@6.0.3))(eslint@9.39.5)
       eslint-plugin-jsdoc:
-        specifier: ^65.5.2
-        version: 65.5.2(eslint@9.39.5)(typescript@6.0.3)
+        specifier: ^65.6.3
+        version: 65.6.3(eslint@9.39.5)(typescript@6.0.3)
       eslint-plugin-prettier:
         specifier: ^5.5.7
         version: 5.5.7(eslint@9.39.5)(prettier@3.9.10)
@@ -93,8 +93,8 @@ packages:
     resolution: {integrity: sha512-K8M2b2ixqOiF5B+qYJIWIznFtvbD8biX2mj31pXmXAaTRUUd2x6anAFZk4GVGXz7sX9tOkx+z6TaQc/paeVCeg==}
     engines: {node: ^22.16.0 || >=24.0.0}
 
-  '@es-joy/jsdoccomment@1.2.0':
-    resolution: {integrity: sha512-EcF8gDd175MRIYEt7ktoe9AUijBba3SSSvnGJ96HQaK1BxjVK8l1QdksVEAY34Lp0byn51FnTszlVMYmD5TI/w==}
+  '@es-joy/jsdoccomment@1.2.4':
+    resolution: {integrity: sha512-aCFLuIdLW25lsNz1XGxc3NdT0HNJLH67iSkTyBwR5sZv/4mHWKjIhsc2lzA4OrQHDMvAHqKWCdVXcb9HVnEpOQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -359,146 +359,146 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@rollup/rollup-android-arm-eabi@4.68.9':
-    resolution: {integrity: sha512-Z1hkXtnYKf3sHDD8F2Ll7g9ZGwgAdVNThyz3KiTGSWkjKgYPz/a3TEPoR7ZXE9YlLvbpaO8g+3zisGbU40WQsg==}
+  '@rollup/rollup-android-arm-eabi@4.69.2':
+    resolution: {integrity: sha512-4+JXsmNwJb6k+ZH8DbhAtOkDIMw4EF3ETid87fuJYHaWcDhJM3sivk6TdADS922fs1lZ8g6UAc52GWRJvmcJDA==}
     cpu: [arm]
     os: [android]
 
-  '@rollup/rollup-android-arm64@4.68.9':
-    resolution: {integrity: sha512-9FG3WZfMVLlbYB8Vyy2w2t50IMbGQ1dWfiCvkacTtXAmXxkHDkxCdomxW6869YEMD1gTsgDF5i9RXASw/8iaZw==}
+  '@rollup/rollup-android-arm64@4.69.2':
+    resolution: {integrity: sha512-DR2XoDSNZjVH2qfQJLI1RzoIWKuxcue6lsQDg6pjU4yqieGuSrPmakwoIIutSnK5XY1WFc3LmS+b7yQctszLFA==}
     cpu: [arm64]
     os: [android]
 
-  '@rollup/rollup-android-x64@4.68.9':
-    resolution: {integrity: sha512-nsxur8e5bfr8YdUwupKED/XJD6X02FVIQkv2zDVJQkesfI0/Lt4vMDFjlWNqWgHbZ38nt8xhk/gbJWdzVtWCfA==}
+  '@rollup/rollup-android-x64@4.69.2':
+    resolution: {integrity: sha512-D2WnF0yoNKNY9NGEya0cWcGjBIylYszDsz78jgKc2Tqwptkbk+8632DxcAvidO8Y4SFpPfIYPopAVJHsuuBtQQ==}
     cpu: [x64]
     os: [android]
 
-  '@rollup/rollup-darwin-arm64@4.68.9':
-    resolution: {integrity: sha512-tkqdvGDK6pmcd419n4zHSFkJcnEIuluYKZArnzWq+O02RYe5jymtAF/c92VP6/JR9nawrV6+LC23GhSPeNZUmA==}
+  '@rollup/rollup-darwin-arm64@4.69.2':
+    resolution: {integrity: sha512-FkeYu4VRtLUJulZOetHxl6/Oe08zH7zfDnNyvVhkedsHIAFgzjvObl+jSYiSBvuEgITwlRdMNA6X/0WpELGgkw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@rollup/rollup-darwin-x64@4.68.9':
-    resolution: {integrity: sha512-1vWrRYmFBNs1UKMogcvl5Vg9mdOA3yQgGQGJrQaxHgnR2Qj57L5QiAJBKk1Ednwanxa6dzxGvBaw4I+Evuxz6g==}
+  '@rollup/rollup-darwin-x64@4.69.2':
+    resolution: {integrity: sha512-KU/DAAcerxcb/WLBLY32fEhSoQs+LykYzaisaPO1pov8sCw/aw17o5adED31wi5hQYMSP133fonDbqFrgkUoRw==}
     cpu: [x64]
     os: [darwin]
 
-  '@rollup/rollup-freebsd-arm64@4.68.9':
-    resolution: {integrity: sha512-4YhNOyTvFKzrL0/abahYjSG1mIEFqFR+xtVom2T8prSk96z8aNgN3f8GUGCtkkC2eYbZvN9tUAGvgMgVq5FfXg==}
+  '@rollup/rollup-freebsd-arm64@4.69.2':
+    resolution: {integrity: sha512-b44+iwtez8hpzaVfmtXy0mtycWZ9Y1mKwg6Rfr9zmVE7XzMCTP3Y/2ickf2DDw8I4N4JQ7iiKVBpw0OxHfzoaA==}
     cpu: [arm64]
     os: [freebsd]
 
-  '@rollup/rollup-freebsd-x64@4.68.9':
-    resolution: {integrity: sha512-Ng7i+xFFd6I21dpTyA/1VKOuKVUCw5+s9kjeffTmg0OkP3Ldnf2F+XcmNfFAqIirK4Nadi505MVG6delN4XqMw==}
+  '@rollup/rollup-freebsd-x64@4.69.2':
+    resolution: {integrity: sha512-elhGo18EUNJV5rJdJdgff4lHyRn6b1SwDfcMpyQ4GlhUScaoTCLwoZ66r/l0jMUFLvgBRu7L2ozZdWWp6x/rmg==}
     cpu: [x64]
     os: [freebsd]
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.68.9':
-    resolution: {integrity: sha512-J9JGwMHb6B2Pi6ewp6kVMhzKHSblqC5QS5gV5u8NKw7semdTzETwwZeJLLUfV3YQqAAQxXNz5FGZDGukcwgO4A==}
+  '@rollup/rollup-linux-arm-gnueabihf@4.69.2':
+    resolution: {integrity: sha512-ONH5g7L1KNXwusJQLd1CfZgR7RrWzrXjBKx3qA/Ud4fLSv52jn0ub5mJqZ6LgRpSZCi7F42HGqF/rHvrAyDY7Q==}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm-musleabihf@4.68.9':
-    resolution: {integrity: sha512-cD3CbynGfXBU0BKX6AJ2TCqyd14ChhDQsH2P6BMAKSQaDXGzY1DUPZoQWcNXeJnsTqmoEWo59VlKgnZ9iAAd1w==}
+  '@rollup/rollup-linux-arm-musleabihf@4.69.2':
+    resolution: {integrity: sha512-wJBt9cLcboMyp+zXWDn3mxxpio29/+RCVxKMohO2+PiHMgUvyTdlMjQWk3xoWT1xUJSUsCpRvrlZCVHgUVivfQ==}
     cpu: [arm]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-arm64-gnu@4.68.9':
-    resolution: {integrity: sha512-pEMURtf2ARso1VzpDp66G7FGdvpHcOKAT1+9TEqbbkWZ2ek91/KUGSP7RUSH1io8JpZiBkvoNhwELdgHH9b38g==}
+  '@rollup/rollup-linux-arm64-gnu@4.69.2':
+    resolution: {integrity: sha512-yN8Fw0ggOx62ppjbBQh1C+VEj5ED8BaDFbdpBY98db0lC7TAn3iW4RVK28QWbJO+owXlLcqGoatjOIoQ++595A==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm64-musl@4.68.9':
-    resolution: {integrity: sha512-x3Ei7a0FYjMe2FMonmgjtRqVlCmrek2NgWC57b4mUbpwtHI9mZV58F0aEdTeA90U0liRks/NRXGQSVETsGP1kg==}
+  '@rollup/rollup-linux-arm64-musl@4.69.2':
+    resolution: {integrity: sha512-f5nXyEWYBTGfUbSRYuoC0Jis6USg31xbITegn/ykfsoGerYQG8lxqmVJ5qzbbG5Iez08YZodnjut+0TDj9lybg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-loong64-gnu@4.68.9':
-    resolution: {integrity: sha512-teiOZq8Eka0Yb3IJypBc4dq2U3u5l6P1vZ4sVjOPWJhOFBeOc3bjUnxv2RHn88jsL2qwX4tXuPc0MoqTO+8gww==}
+  '@rollup/rollup-linux-loong64-gnu@4.69.2':
+    resolution: {integrity: sha512-AFV+MEeYk4RX5wEjdDG9ZaNHfvZmMycMJyoFeO8XgbobB3rR7a7IqYcVxNpC3YGIECH7DihUQB4MG8RyWtYibA==}
     cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-loong64-musl@4.68.9':
-    resolution: {integrity: sha512-51rITRfuF6LN+kZgAdYwk7qkQFlO87Tm1L/nO34kWEIuu8tJmMn1EBdBNdCOM68f93dILWY64QZECKcW2j2i7Q==}
+  '@rollup/rollup-linux-loong64-musl@4.69.2':
+    resolution: {integrity: sha512-1NLqfKVgZ2W87ttnsCyO7qa2jplE3+w5YuTcqFcSbGnh856UjUQgPgYriHcPLeOSjfMda9MEjkSBuRlixogFgQ==}
     cpu: [loong64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-ppc64-gnu@4.68.9':
-    resolution: {integrity: sha512-nA1dtgROg2B4FPJbp3cpldu1dfbAs/uGFGsy+ZgZyIojvrGldgdeasnsKHNRuDI6gF47mb63rge6GKZHCiItuA==}
+  '@rollup/rollup-linux-ppc64-gnu@4.69.2':
+    resolution: {integrity: sha512-GtD/zYRaCnKmprkcR2QG2vHHIFoNv/PACA/zlfKrucQ1zl5gbhtK4+7xztFEV3a0/9PVSv1i2M3OovklDWaddg==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-ppc64-musl@4.68.9':
-    resolution: {integrity: sha512-BG9NS84ehLVomSi35jSFDeMCRL+Mkz0PsBrjuAkgGHT/k+ZZIQ6rlQBmrAa11q/voQsiH8UeaUzi4FZFQn3syw==}
+  '@rollup/rollup-linux-ppc64-musl@4.69.2':
+    resolution: {integrity: sha512-66aTVv7j3cCftdj5X22CHMgSnPoBWaRVa8zk7Z8U9veLPCU/PQSP6dLYOeR5efg4vwqyHiMs2XLQRuALTX4jYw==}
     cpu: [ppc64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-riscv64-gnu@4.68.9':
-    resolution: {integrity: sha512-771hNPYszO5g7FeqxR4LO8Qmi2xpjRcXjXfMYsgXLFz+5bNkCR4OPllgyz65v9wlTX4ZoVmbh8pCZhpm2LsykA==}
+  '@rollup/rollup-linux-riscv64-gnu@4.69.2':
+    resolution: {integrity: sha512-/0pP6xC1CvzENgWzKp78GD31Gck5O5cgQ4RA6L/tnMl24JztKfUSkbjsVPrVg+f6pY1BdUKGOW/oL0oxQdddHw==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-riscv64-musl@4.68.9':
-    resolution: {integrity: sha512-zLCA6Rw0J04hsqogzzsUxEUr5jaInUgqkKnw3WsSHuCSQPbXWexrgphDDRJZGMeSCn2GQP7gJtzq/I5NwzVc3w==}
+  '@rollup/rollup-linux-riscv64-musl@4.69.2':
+    resolution: {integrity: sha512-1pRZJ9EhC46pnO5nZhKvg7o8ZGfRldmvMmI9WG+zxlmmvkbz1B+72MOCDRIXa6azOJEZxWG390ZdLRCroK9KCg==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-s390x-gnu@4.68.9':
-    resolution: {integrity: sha512-TDl99JOOD8/uz6I3ECtboFOTZzodZ4VzJqfVjHqCo12fF+F/3bcf4dC5UC3lsGXQCGBMCxGZqrjj3h7fQijf1Q==}
+  '@rollup/rollup-linux-s390x-gnu@4.69.2':
+    resolution: {integrity: sha512-1OtbEn4eSRxLwcv3JyGAGCSDnzSRwhTXM0F0lqH+W3yk+VYsvRl+eMYspQ1OC3U9fRbYuaVADIXwXEMBzu+30Q==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-gnu@4.68.9':
-    resolution: {integrity: sha512-oagkVYyesngXT4SmFKcGigT1rOZm/uYYowzg7JPP2k9wngF8cw8Kaunzn+HjejJl+Ec2ZD1F68hiXw2FB4cHYA==}
+  '@rollup/rollup-linux-x64-gnu@4.69.2':
+    resolution: {integrity: sha512-f6r8/c2UkIDBKlw5qutZRjLMIlsBdb8auSvZODyG7+DX4dG8abi91IqnGxntj0K0PJTjLk1y6Z0An3noMOF7dw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-musl@4.68.9':
-    resolution: {integrity: sha512-uDyXfmD1FCL+6WtyjhHDjqBKl4j0Kej11iQybR6+h72o5fFL6xyEmWsQWoMngJph9tOeiCeD45f+X0OccYyRlQ==}
+  '@rollup/rollup-linux-x64-musl@4.69.2':
+    resolution: {integrity: sha512-r0lxrwJN9QY8KwbjnWz6UGpWV5VXckFj4/eqnsRnhNniRG1xrq6ph4hrr6kVJABVvKnXa1kZLt3bGyjSa1lHAg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-openbsd-x64@4.68.9':
-    resolution: {integrity: sha512-sHr4zSqntivPmVau57RrRBMEoTqW8V/iLLfWghbvWcLMOR9PuswVASI4cGA4rJ3PLt8rynrNGK5tVftrH2g+dw==}
+  '@rollup/rollup-openbsd-x64@4.69.2':
+    resolution: {integrity: sha512-r94yeG4t+g0GLBpEsfokcIlNNVYaVVN6Ng+9JFRp54UZAqmr3Bu9Vfi1IfONqfL8A5HQhRl2zVhQFNXSYFbMfQ==}
     cpu: [x64]
     os: [openbsd]
 
-  '@rollup/rollup-openharmony-arm64@4.68.9':
-    resolution: {integrity: sha512-WCZET31LREmsAQCWictbgAdkJLejg7Gzm7hYL51wEROMZ7gziQK38WEfLKRp1Rdm2jnwnLxoJu7ttpjHQWr9CQ==}
+  '@rollup/rollup-openharmony-arm64@4.69.2':
+    resolution: {integrity: sha512-Iy+0E2dlt1bZh5EDGJYvutlw7xCebpLXSj4UcioF22atlZAGeBK1mzU87sKPACiK7E5i24MyCvYnOh9dYlYaCA==}
     cpu: [arm64]
     os: [openharmony]
 
-  '@rollup/rollup-win32-arm64-msvc@4.68.9':
-    resolution: {integrity: sha512-UwlCeuUlZqWrLpw4LuMgfpp+2e0HOe7cnbkUPoICxCtAFVv3IaB1qKfGaC/iRG3T29hGuzX1Dr20/rqtuVN4bw==}
+  '@rollup/rollup-win32-arm64-msvc@4.69.2':
+    resolution: {integrity: sha512-6QX54PqiBb3ghQrkoDjBQHFjdN38UDnKa8VySVIJ1/lWyTlovcr9zy7CuK0aRPVAo9THrM0M21WCJXBJNJqFMA==}
     cpu: [arm64]
     os: [win32]
 
-  '@rollup/rollup-win32-ia32-msvc@4.68.9':
-    resolution: {integrity: sha512-NgU7PKTSftWBK2wecMH/McGvM3a4nSa/I8zoS8o22sjPSScuGGyAfr1FoDQWEs+iuvFEQ/PKuRcZ3vO5u0Xqjw==}
+  '@rollup/rollup-win32-ia32-msvc@4.69.2':
+    resolution: {integrity: sha512-XrJjR/1yAYxg91k9xzscqLTJJoQJQcFnJrIlgFvpq//wpSTQy88fJ6HZ2XeNNrFnzYAMPRtVCL1/o5UpbOLqfw==}
     cpu: [ia32]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-gnu@4.68.9':
-    resolution: {integrity: sha512-xbFrHua9IPguaCF7I2bRiebq/OGdIJbHbTUruHMrVD91CcIxhNRpkl2JAiGEPpPaqW7hJLUbroXQ07Kde/ziGg==}
+  '@rollup/rollup-win32-x64-gnu@4.69.2':
+    resolution: {integrity: sha512-Ly3HSSfCDa7TM5qKuKaG41iRMx0DAbtDS0KEMK8dca773LaRRxZwKmb1vyGvlBUCjz89jttqM5AiQZ/GsPAHCg==}
     cpu: [x64]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-msvc@4.68.9':
-    resolution: {integrity: sha512-7xXs09Zvhwb0aaVJQ+t+NZYp/G7SMKxt+0BVsoNVP1ckLsTxazNBeqL8b91STBOOPj0o/6NEGLXnFaICm9Yi5Q==}
+  '@rollup/rollup-win32-x64-msvc@4.69.2':
+    resolution: {integrity: sha512-fgFsmnRFyTzkNGdyAGloCpbMlBVeeajaz7njIovDfzaFZImR7ADo6TqoJ1xaP399bBT2JFH9cdONfP1De114aw==}
     cpu: [x64]
     os: [win32]
 
@@ -543,9 +543,6 @@ packages:
 
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
-
-  '@types/estree@1.0.10':
-    resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
 
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
@@ -607,12 +604,28 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
+  '@typescript-eslint/project-service@8.74.0':
+    resolution: {integrity: sha512-z/mymuE+JlEeSFIv3Mo70EvgG1Zz74Hl0IDfExfXutARAP834bt+MppTD7mVAwmZO0GdxdOAi0jbTam749eH6g==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
   '@typescript-eslint/scope-manager@8.73.0':
     resolution: {integrity: sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
+  '@typescript-eslint/scope-manager@8.74.0':
+    resolution: {integrity: sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
   '@typescript-eslint/tsconfig-utils@8.73.0':
     resolution: {integrity: sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/tsconfig-utils@8.74.0':
+    resolution: {integrity: sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
@@ -628,8 +641,22 @@ packages:
     resolution: {integrity: sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
+  '@typescript-eslint/types@8.74.0':
+    resolution: {integrity: sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
   '@typescript-eslint/typescript-estree@8.73.0':
     resolution: {integrity: sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
+      typescript: '>=4.8.4 <6.1.0'
+    peerDependenciesMeta:
+      '@typescript/native':
+        optional: true
+
+  '@typescript-eslint/typescript-estree@8.74.0':
+    resolution: {integrity: sha512-wL348k6l92DNG+kPP5rVpKwNBoz7a3xRZy3TPKc1uymQttd7u7gcMv3eENmcuh4CjC4mO3FTM0DYstFXMyDLuw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
@@ -645,8 +672,19 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
+  '@typescript-eslint/utils@8.74.0':
+    resolution: {integrity: sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
+
   '@typescript-eslint/visitor-keys@8.73.0':
     resolution: {integrity: sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/visitor-keys@8.74.0':
+    resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@vitest/mocker@5.1.2':
@@ -733,8 +771,8 @@ packages:
   apg-js@4.4.0:
     resolution: {integrity: sha512-fefmXFknJmtgtNEXfPwZKYkMFX4Fyeyz+fNF6JWp87biGOPslJbCBVU158zvKRZfHBKnJDy8CMM40oLFGkXT8Q==}
 
-  are-docs-informative@0.1.1:
-    resolution: {integrity: sha512-sqRsNQBwbKLRX0jV5Cu5uzmtflf892n4Vukz7T659ebL4pz3mpOqCMU7lxMoBTFwnp10E3YB5ZcyHM41W5bcDA==}
+  are-docs-informative@0.1.2:
+    resolution: {integrity: sha512-ivIO3M7NYwWxOmC0uU9wBGF/c6b8VdKmYuIbH6cwpvfw8W5MttFaecUmMqOl77D/rZU9ipN/eB1E17ry+SEI4Q==}
     engines: {node: '>=18'}
 
   argparse@2.0.1:
@@ -794,6 +832,10 @@ packages:
     resolution: {integrity: sha512-Vh3dmFbc4wZeox7M9I/0L9GfFd83Su4+yCck/OF9Gi/P/dAHn0RT7X4K9R7gMNMhDck3DvhR6QXsnQdjjgwNvQ==}
     engines: {node: 20 || >=22}
 
+  brace-expansion@5.1.2:
+    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
+    engines: {node: 20 || >=22}
+
   bytes@3.1.2:
     resolution: {integrity: sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==}
     engines: {node: '>= 0.8'}
@@ -829,8 +871,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  comment-parser@1.4.9:
-    resolution: {integrity: sha512-+2AvZKjJaNq9GQljm3tr0utwrig5BL+jgJGvz5rDpGKNIp+ojcRXWUwBbh/sGIi1QCprR6PsKFakub+w1v+4hQ==}
+  comment-parser@1.4.11:
+    resolution: {integrity: sha512-bZMt5Mw4GgsMmnOZ5mHsHzyexC5JgzDbyMk5P0/RMqVPbK9sL+qOQyTGO95xCWQ8VhUzCbTdKkgcgGuofaVjuw==}
     engines: {node: '>= 12.0.0'}
 
   concat-map@0.0.1:
@@ -1004,8 +1046,8 @@ packages:
       '@typescript-eslint/parser':
         optional: true
 
-  eslint-plugin-jsdoc@65.5.2:
-    resolution: {integrity: sha512-zndWp29JWTh2q1cWZgwKHiyB454BCwTti0mpk3qC6V0LF3a3YOJJAHDCqI82WmbGMNUqiZUlbZcGy3kkX5tq/w==}
+  eslint-plugin-jsdoc@65.6.3:
+    resolution: {integrity: sha512-BiAoLdbApJdXcPInJKwFM/eHng4+OpQ3fGzXME0pJihMWBYfX9HGa2N0YM9thjmckaMxCoS+/0EE9rpfWAN7vA==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -1455,6 +1497,10 @@ packages:
     resolution: {integrity: sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==}
     engines: {node: '>=18'}
 
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
+
   minimatch@11.0.9:
     resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
     engines: {node: 20 || >=22}
@@ -1651,8 +1697,8 @@ packages:
     engines: {node: '>= 0.4'}
     hasBin: true
 
-  rollup@4.68.9:
-    resolution: {integrity: sha512-cv6sHP984hH1Wo4m1yBwyYOTtOVczamnB4KapDqQHCJZLVsMNDsEEP3/+6mHkt7NIAeVGPoE+fFKXRBL5dIjHg==}
+  rollup@4.69.2:
+    resolution: {integrity: sha512-r11X4mycgV5bGNZO36K8UrfeLvLDTyGDecTXleVN/Knv0R24n5FJrZ4jYsEKrcHX2imo22kkNK+nKW5VpFjIGA==}
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
@@ -1731,8 +1777,8 @@ packages:
     resolution: {integrity: sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==}
     engines: {node: '>= 0.4'}
 
-  source-map-js@1.2.4:
-    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
   source-map@0.8.0:
@@ -2035,8 +2081,8 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.0
-      '@types/estree': 1.0.10
+      '@es-joy/jsdoccomment': 1.2.4
+      '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
     optionalDependencies:
@@ -2046,13 +2092,13 @@ snapshots:
 
   '@es-joy/esutils@3.0.0':
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
 
-  '@es-joy/jsdoccomment@1.2.0':
+  '@es-joy/jsdoccomment@1.2.4':
     dependencies:
-      '@types/estree': 1.0.10
-      '@typescript-eslint/types': 8.73.0
-      comment-parser: 1.4.9
+      '@types/estree': 1.0.11
+      '@typescript-eslint/types': 8.74.0
+      comment-parser: 1.4.11
       esquery: 1.7.0
       jsdoc-type-pratt-parser: 9.5.0
 
@@ -2233,82 +2279,82 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@rollup/rollup-android-arm-eabi@4.68.9':
+  '@rollup/rollup-android-arm-eabi@4.69.2':
     optional: true
 
-  '@rollup/rollup-android-arm64@4.68.9':
+  '@rollup/rollup-android-arm64@4.69.2':
     optional: true
 
-  '@rollup/rollup-android-x64@4.68.9':
+  '@rollup/rollup-android-x64@4.69.2':
     optional: true
 
-  '@rollup/rollup-darwin-arm64@4.68.9':
+  '@rollup/rollup-darwin-arm64@4.69.2':
     optional: true
 
-  '@rollup/rollup-darwin-x64@4.68.9':
+  '@rollup/rollup-darwin-x64@4.69.2':
     optional: true
 
-  '@rollup/rollup-freebsd-arm64@4.68.9':
+  '@rollup/rollup-freebsd-arm64@4.69.2':
     optional: true
 
-  '@rollup/rollup-freebsd-x64@4.68.9':
+  '@rollup/rollup-freebsd-x64@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.68.9':
+  '@rollup/rollup-linux-arm-gnueabihf@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-arm-musleabihf@4.68.9':
+  '@rollup/rollup-linux-arm-musleabihf@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-arm64-gnu@4.68.9':
+  '@rollup/rollup-linux-arm64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-arm64-musl@4.68.9':
+  '@rollup/rollup-linux-arm64-musl@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-loong64-gnu@4.68.9':
+  '@rollup/rollup-linux-loong64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-loong64-musl@4.68.9':
+  '@rollup/rollup-linux-loong64-musl@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-gnu@4.68.9':
+  '@rollup/rollup-linux-ppc64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-musl@4.68.9':
+  '@rollup/rollup-linux-ppc64-musl@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-gnu@4.68.9':
+  '@rollup/rollup-linux-riscv64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-musl@4.68.9':
+  '@rollup/rollup-linux-riscv64-musl@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-s390x-gnu@4.68.9':
+  '@rollup/rollup-linux-s390x-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@4.68.9':
+  '@rollup/rollup-linux-x64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-linux-x64-musl@4.68.9':
+  '@rollup/rollup-linux-x64-musl@4.69.2':
     optional: true
 
-  '@rollup/rollup-openbsd-x64@4.68.9':
+  '@rollup/rollup-openbsd-x64@4.69.2':
     optional: true
 
-  '@rollup/rollup-openharmony-arm64@4.68.9':
+  '@rollup/rollup-openharmony-arm64@4.69.2':
     optional: true
 
-  '@rollup/rollup-win32-arm64-msvc@4.68.9':
+  '@rollup/rollup-win32-arm64-msvc@4.69.2':
     optional: true
 
-  '@rollup/rollup-win32-ia32-msvc@4.68.9':
+  '@rollup/rollup-win32-ia32-msvc@4.69.2':
     optional: true
 
-  '@rollup/rollup-win32-x64-gnu@4.68.9':
+  '@rollup/rollup-win32-x64-gnu@4.69.2':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.68.9':
+  '@rollup/rollup-win32-x64-msvc@4.69.2':
     optional: true
 
   '@rtsao/scc@1.1.0': {}
@@ -2355,8 +2401,6 @@ snapshots:
       '@types/node': 26.6.6
 
   '@types/deep-eql@4.0.2': {}
-
-  '@types/estree@1.0.10': {}
 
   '@types/estree@1.0.11': {}
 
@@ -2436,7 +2480,16 @@ snapshots:
   '@typescript-eslint/project-service@8.73.0(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.73.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.73.0
+      '@typescript-eslint/types': 8.74.0
+      debug: 4.4.3
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@typescript-eslint/project-service@8.74.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
       debug: 4.4.3
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -2447,7 +2500,16 @@ snapshots:
       '@typescript-eslint/types': 8.73.0
       '@typescript-eslint/visitor-keys': 8.73.0
 
+  '@typescript-eslint/scope-manager@8.74.0':
+    dependencies:
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/visitor-keys': 8.74.0
+
   '@typescript-eslint/tsconfig-utils@8.73.0(typescript@6.0.3)':
+    dependencies:
+      typescript: 6.0.3
+
+  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
@@ -2466,6 +2528,8 @@ snapshots:
 
   '@typescript-eslint/types@8.73.0': {}
 
+  '@typescript-eslint/types@8.74.0': {}
+
   '@typescript-eslint/typescript-estree@8.73.0(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/project-service': 8.73.0(typescript@6.0.3)
@@ -2474,6 +2538,21 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.73.0
       debug: 4.4.3
       minimatch: 11.0.9
+      semver: 7.8.6
+      tinyglobby: 0.2.17
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/project-service': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/visitor-keys': 8.74.0
+      debug: 4.4.3
+      minimatch: 11.0.10
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -2493,9 +2572,26 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
+  '@typescript-eslint/utils@8.74.0(eslint@9.39.5)(typescript@6.0.3)':
+    dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5)
+      '@typescript-eslint/scope-manager': 8.74.0
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/typescript-estree': 8.74.0(typescript@6.0.3)
+      eslint: 9.39.5
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+
   '@typescript-eslint/visitor-keys@8.73.0':
     dependencies:
       '@typescript-eslint/types': 8.73.0
+      eslint-visitor-keys: 5.0.1
+
+  '@typescript-eslint/visitor-keys@8.74.0':
+    dependencies:
+      '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
   '@vitest/mocker@5.1.2(vite@7.3.6(@types/node@26.6.6)(tsx@4.23.15))':
@@ -2598,7 +2694,7 @@ snapshots:
 
   apg-js@4.4.0: {}
 
-  are-docs-informative@0.1.1: {}
+  are-docs-informative@0.1.2: {}
 
   argparse@2.0.1: {}
 
@@ -2687,6 +2783,10 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
+  brace-expansion@5.1.2:
+    dependencies:
+      balanced-match: 4.0.4
+
   bytes@3.1.2: {}
 
   call-bind-apply-helpers@1.0.2:
@@ -2721,7 +2821,7 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  comment-parser@1.4.9: {}
+  comment-parser@1.4.11: {}
 
   concat-map@0.0.1: {}
 
@@ -2975,14 +3075,14 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-plugin-jsdoc@65.5.2(eslint@9.39.5)(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.6.3(eslint@9.39.5)(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.0
+      '@es-joy/jsdoccomment': 1.2.4
       '@es-joy/resolve.exports': 1.2.0
-      '@typescript-eslint/utils': 8.73.0(eslint@9.39.5)(typescript@6.0.3)
-      are-docs-informative: 0.1.1
-      comment-parser: 1.4.9
+      '@typescript-eslint/utils': 8.74.0(eslint@9.39.5)(typescript@6.0.3)
+      are-docs-informative: 0.1.2
+      comment-parser: 1.4.11
       debug: 4.4.3
       escape-string-regexp: 5.0.0
       eslint: 9.39.5
@@ -3481,6 +3581,11 @@ snapshots:
     dependencies:
       mime-db: 1.54.0
 
+  minimatch@11.0.10:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.2
+
   minimatch@11.0.9:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
@@ -3628,7 +3733,7 @@ snapshots:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
 
   prelude-ls@1.2.1: {}
 
@@ -3694,36 +3799,36 @@ snapshots:
       path-parse: 1.0.7
       supports-preserve-symlinks-flag: 1.0.0
 
-  rollup@4.68.9:
+  rollup@4.69.2:
     dependencies:
       '@types/estree': 1.0.11
     optionalDependencies:
-      '@rollup/rollup-android-arm-eabi': 4.68.9
-      '@rollup/rollup-android-arm64': 4.68.9
-      '@rollup/rollup-android-x64': 4.68.9
-      '@rollup/rollup-darwin-arm64': 4.68.9
-      '@rollup/rollup-darwin-x64': 4.68.9
-      '@rollup/rollup-freebsd-arm64': 4.68.9
-      '@rollup/rollup-freebsd-x64': 4.68.9
-      '@rollup/rollup-linux-arm-gnueabihf': 4.68.9
-      '@rollup/rollup-linux-arm-musleabihf': 4.68.9
-      '@rollup/rollup-linux-arm64-gnu': 4.68.9
-      '@rollup/rollup-linux-arm64-musl': 4.68.9
-      '@rollup/rollup-linux-loong64-gnu': 4.68.9
-      '@rollup/rollup-linux-loong64-musl': 4.68.9
-      '@rollup/rollup-linux-ppc64-gnu': 4.68.9
-      '@rollup/rollup-linux-ppc64-musl': 4.68.9
-      '@rollup/rollup-linux-riscv64-gnu': 4.68.9
-      '@rollup/rollup-linux-riscv64-musl': 4.68.9
-      '@rollup/rollup-linux-s390x-gnu': 4.68.9
-      '@rollup/rollup-linux-x64-gnu': 4.68.9
-      '@rollup/rollup-linux-x64-musl': 4.68.9
-      '@rollup/rollup-openbsd-x64': 4.68.9
-      '@rollup/rollup-openharmony-arm64': 4.68.9
-      '@rollup/rollup-win32-arm64-msvc': 4.68.9
-      '@rollup/rollup-win32-ia32-msvc': 4.68.9
-      '@rollup/rollup-win32-x64-gnu': 4.68.9
-      '@rollup/rollup-win32-x64-msvc': 4.68.9
+      '@rollup/rollup-android-arm-eabi': 4.69.2
+      '@rollup/rollup-android-arm64': 4.69.2
+      '@rollup/rollup-android-x64': 4.69.2
+      '@rollup/rollup-darwin-arm64': 4.69.2
+      '@rollup/rollup-darwin-x64': 4.69.2
+      '@rollup/rollup-freebsd-arm64': 4.69.2
+      '@rollup/rollup-freebsd-x64': 4.69.2
+      '@rollup/rollup-linux-arm-gnueabihf': 4.69.2
+      '@rollup/rollup-linux-arm-musleabihf': 4.69.2
+      '@rollup/rollup-linux-arm64-gnu': 4.69.2
+      '@rollup/rollup-linux-arm64-musl': 4.69.2
+      '@rollup/rollup-linux-loong64-gnu': 4.69.2
+      '@rollup/rollup-linux-loong64-musl': 4.69.2
+      '@rollup/rollup-linux-ppc64-gnu': 4.69.2
+      '@rollup/rollup-linux-ppc64-musl': 4.69.2
+      '@rollup/rollup-linux-riscv64-gnu': 4.69.2
+      '@rollup/rollup-linux-riscv64-musl': 4.69.2
+      '@rollup/rollup-linux-s390x-gnu': 4.69.2
+      '@rollup/rollup-linux-x64-gnu': 4.69.2
+      '@rollup/rollup-linux-x64-musl': 4.69.2
+      '@rollup/rollup-openbsd-x64': 4.69.2
+      '@rollup/rollup-openharmony-arm64': 4.69.2
+      '@rollup/rollup-win32-arm64-msvc': 4.69.2
+      '@rollup/rollup-win32-ia32-msvc': 4.69.2
+      '@rollup/rollup-win32-x64-gnu': 4.69.2
+      '@rollup/rollup-win32-x64-msvc': 4.69.2
       fsevents: 2.3.3
 
   router@2.2.0:
@@ -3844,7 +3949,7 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
-  source-map-js@1.2.4: {}
+  source-map-js@1.3.0: {}
 
   source-map@0.8.0:
     optional: true
@@ -4032,7 +4137,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
       postcss: 8.5.34
-      rollup: 4.68.9
+      rollup: 4.69.2
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 26.6.6
