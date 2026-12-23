@@ -68,7 +68,7 @@
     "eslint-plugin-jsdoc": "^65.8.8",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.2",
     "vitest": "^5.1.2"
   },
