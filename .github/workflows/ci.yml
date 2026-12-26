@@ -12,19 +12,17 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
-      - name: Set up pnpm
-        uses: pnpm/action-setup@v6
-        with:
-          version: 10.32.1
-
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: pnpm
+          # Lockfile updates miss the cache and saving it costs as much as installing.
+          package-manager-cache: false
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+        run: |
+          corepack enable pnpm
+          pnpm install --frozen-lockfile
 
       - name: Typecheck
         run: pnpm typecheck
