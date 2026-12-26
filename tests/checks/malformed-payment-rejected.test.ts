@@ -2,77 +2,38 @@ import { describe, expect, it, vi } from "vitest";
 
 import { malformedPaymentHeaders } from "../../src/fixtures/malformed-payment.js";
 import { runMalformedPaymentRejectedCheck } from "../../src/checks/malformed-payment-rejected.js";
+import { target } from "../fixtures.js";
+
+function checkResponses(...statuses: number[]) {
+  const fetchImpl = vi.fn<typeof fetch>();
+  // The first request establishes the unpaid baseline.
+  for (const status of [402, ...statuses]) {
+    fetchImpl.mockResolvedValueOnce(new Response(null, { status }));
+  }
+
+  return runMalformedPaymentRejectedCheck({
+    target,
+    malformedHeaders: malformedPaymentHeaders,
+    fetchImpl,
+  });
+}
 
 describe("runMalformedPaymentRejectedCheck", () => {
-  it("passes when all malformed payment attempts return client errors", async () => {
-    const fetchImpl = vi
-      .fn()
-      .mockResolvedValueOnce(new Response(null, { status: 402 }))
-      .mockResolvedValueOnce(new Response(null, { status: 400 }))
-      .mockResolvedValueOnce(new Response(null, { status: 402 }))
-      .mockResolvedValueOnce(new Response(null, { status: 400 }));
-
-    const result = await runMalformedPaymentRejectedCheck({
-      target: "http://localhost:4123/protected",
-      malformedHeaders: malformedPaymentHeaders,
-      fetchImpl,
-    });
+  it("checks every malformed payment for a 400 or 402 rejection", async () => {
+    const result = await checkResponses(400, 402, 400);
 
     expect(result.status).toBe("pass");
-    expect(result.summary).toContain("rejected");
+    expect(result.evidence).toEqual({ statuses: [400, 402, 400] });
   });
 
-  it("fails when a malformed payment attempt is accepted", async () => {
-    const fetchImpl = vi
-      .fn()
-      .mockResolvedValueOnce(new Response(null, { status: 402 }))
-      .mockResolvedValueOnce(new Response("ok", { status: 200 }))
-      .mockResolvedValueOnce(new Response(null, { status: 400 }))
-      .mockResolvedValueOnce(new Response(null, { status: 402 }));
+  it.each([200, 302, 500])(
+    "fails on the first malformed payment that returns %i",
+    async (status) => {
+      const result = await checkResponses(status);
 
-    const result = await runMalformedPaymentRejectedCheck({
-      target: "http://localhost:4123/protected",
-      malformedHeaders: malformedPaymentHeaders,
-      fetchImpl,
-    });
-
-    expect(result.status).toBe("fail");
-    expect(result.summary).toContain("200");
-  });
-
-  it("fails when a malformed payment attempt returns a server error", async () => {
-    const fetchImpl = vi
-      .fn()
-      .mockResolvedValueOnce(new Response(null, { status: 402 }))
-      .mockResolvedValueOnce(new Response("boom", { status: 500 }))
-      .mockResolvedValueOnce(new Response(null, { status: 400 }))
-      .mockResolvedValueOnce(new Response(null, { status: 402 }));
-
-    const result = await runMalformedPaymentRejectedCheck({
-      target: "http://localhost:4123/protected",
-      malformedHeaders: malformedPaymentHeaders,
-      fetchImpl,
-    });
-
-    expect(result.status).toBe("fail");
-    expect(result.summary).toContain("500");
-  });
-
-  it("fails when a malformed payment attempt is redirected instead of rejected", async () => {
-    const fetchImpl = vi
-      .fn()
-      .mockResolvedValueOnce(new Response(null, { status: 402 }))
-      .mockResolvedValueOnce(new Response(null, { status: 302 }))
-      .mockResolvedValueOnce(new Response(null, { status: 400 }))
-      .mockResolvedValueOnce(new Response(null, { status: 402 }));
-
-    const result = await runMalformedPaymentRejectedCheck({
-      target: "http://localhost:4123/protected",
-      malformedHeaders: malformedPaymentHeaders,
-      fetchImpl,
-    });
-
-    expect(result.status).toBe("fail");
-    expect(result.summary).toContain("302");
-  });
+      expect(result.status).toBe("fail");
+      expect(result.summary).toContain(String(status));
+      expect(result.evidence).toEqual({ statuses: [status] });
+    },
+  );
 });

@@ -1,108 +1,54 @@
-import { describe, expect, it, vi } from "vitest";
+import { describe, expect, it } from "vitest";
 import { encodePaymentRequiredHeader } from "@x402/core/http";
-import type { PaymentRequired } from "@x402/core/types";
 
 import { runChallengeShapeCheck } from "../../src/checks/challenge-shape.js";
+import { evmChallenge, target } from "../fixtures.js";
 
-const validPaymentRequired: PaymentRequired = {
-  x402Version: 2,
-  resource: {
-    url: "http://localhost:4123/protected",
-    description: "Protected test resource",
-    mimeType: "application/json",
-  },
-  accepts: [
-    {
-      scheme: "exact",
-      network: "eip155:84532",
-      amount: "10000",
-      asset: "0x0000000000000000000000000000000000000001",
-      payTo: "0x0000000000000000000000000000000000000002",
-      maxTimeoutSeconds: 60,
-      extra: {
-        facilitatorUrl: "https://facilitator.example.com",
-      },
-    },
-  ],
-};
+function probe(status: number, header?: string) {
+  return runChallengeShapeCheck({
+    target,
+    fetchImpl: async () =>
+      new Response(null, {
+        status,
+        headers: header ? { "PAYMENT-REQUIRED": header } : {},
+      }),
+  });
+}
 
 describe("runChallengeShapeCheck", () => {
-  it("passes when the unpaid probe returns 402 with a valid PAYMENT-REQUIRED header", async () => {
-    const fetchImpl = vi.fn().mockResolvedValue(
-      new Response(null, {
-        status: 402,
-        headers: {
-          "PAYMENT-REQUIRED": encodePaymentRequiredHeader(validPaymentRequired),
-        },
-      }),
-    );
-
-    const result = await runChallengeShapeCheck({
-      target: "http://localhost:4123/protected",
-      fetchImpl,
-    });
+  it("returns the decoded challenge as evidence for a valid 402", async () => {
+    const result = await probe(402, encodePaymentRequiredHeader(evmChallenge));
 
     expect(result.status).toBe("pass");
-    expect(result.summary).toContain("PAYMENT-REQUIRED");
+    expect(result.evidence).toEqual(evmChallenge);
   });
 
   it("fails when 402 is returned without the PAYMENT-REQUIRED header", async () => {
-    const result = await runChallengeShapeCheck({
-      target: "http://localhost:4123/protected",
-      fetchImpl: vi.fn().mockResolvedValue(new Response(null, { status: 402 })),
-    });
+    const result = await probe(402);
 
     expect(result.status).toBe("fail");
     expect(result.fix).toContain("PAYMENT-REQUIRED");
   });
 
   it("fails when an unpaid probe incorrectly returns 200", async () => {
-    const result = await runChallengeShapeCheck({
-      target: "http://localhost:4123/protected",
-      fetchImpl: vi.fn().mockResolvedValue(new Response("ok", { status: 200 })),
-    });
+    const result = await probe(200);
 
     expect(result.status).toBe("fail");
     expect(result.summary).toContain("Expected 402");
   });
 
-  it("fails when the PAYMENT-REQUIRED header is not valid base64", async () => {
-    const result = await runChallengeShapeCheck({
-      target: "http://localhost:4123/protected",
-      fetchImpl: vi.fn().mockResolvedValue(
-        new Response(null, {
-          status: 402,
-          headers: {
-            "PAYMENT-REQUIRED": "not-base64",
-          },
-        }),
-      ),
-    });
+  it("rejects a malformed PAYMENT-REQUIRED header", async () => {
+    const result = await probe(402, "not-base64");
 
     expect(result.status).toBe("fail");
-    expect(result.summary).toContain("Invalid");
+    expect(result.summary).toContain("Invalid PAYMENT-REQUIRED header");
   });
 
-  it("fails when the PAYMENT-REQUIRED header decodes to an invalid schema", async () => {
-    const invalidHeader = Buffer.from(
-      JSON.stringify({
-        x402Version: 2,
-        accepts: [],
-      }),
-      "utf8",
+  it("rejects a decoded challenge with an invalid schema", async () => {
+    const header = Buffer.from(
+      JSON.stringify({ x402Version: 2, accepts: [] }),
     ).toString("base64");
-
-    const result = await runChallengeShapeCheck({
-      target: "http://localhost:4123/protected",
-      fetchImpl: vi.fn().mockResolvedValue(
-        new Response(null, {
-          status: 402,
-          headers: {
-            "PAYMENT-REQUIRED": invalidHeader,
-          },
-        }),
-      ),
-    });
+    const result = await probe(402, header);
 
     expect(result.status).toBe("fail");
     expect(result.summary).toContain("schema");
