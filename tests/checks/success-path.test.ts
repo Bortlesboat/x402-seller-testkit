@@ -1,57 +1,24 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { describe, expect, it } from "vitest";
 import { encodePaymentResponseHeader } from "@x402/core/http";
-import type { PaymentRequired, SettleResponse } from "@x402/core/types";
+import type { SettleResponse } from "@x402/core/types";
 
 import { runSuccessPathCheck } from "../../src/checks/success-path.js";
 import { startLocalExpressServer } from "../../examples/local-express/server.js";
 import { startMockFacilitator } from "../../examples/local-express/mock-facilitator.js";
-
-const validPaymentRequired: PaymentRequired = {
-  x402Version: 2,
-  resource: {
-    url: "http://localhost:4123/protected",
-    description: "Protected test resource",
-    mimeType: "application/json",
-  },
-  accepts: [
-    {
-      scheme: "exact",
-      network: "mock:local",
-      amount: "10000",
-      asset: "mock:usdc",
-      payTo: "seller:local",
-      maxTimeoutSeconds: 60,
-      extra: {
-        facilitatorUrl: "http://localhost:4000",
-      },
-    },
-  ],
-};
+import { buildLocalMockPaymentRequired } from "../../src/fixtures/local-mock.js";
+import { target } from "../fixtures.js";
 
 describe("runSuccessPathCheck", () => {
-  let closeSeller: (() => Promise<void>) | undefined;
-  let closeFacilitator: (() => Promise<void>) | undefined;
-
-  afterEach(async () => {
-    if (closeSeller) {
-      await closeSeller();
-      closeSeller = undefined;
-    }
-
-    if (closeFacilitator) {
-      await closeFacilitator();
-      closeFacilitator = undefined;
-    }
-  });
-
-  it("passes against the local mock seller and facilitator", async () => {
+  it("passes against the local mock seller and facilitator", async ({
+    onTestFinished,
+  }) => {
     const facilitator = await startMockFacilitator();
-    closeFacilitator = facilitator.close;
+    onTestFinished(facilitator.close);
 
     const seller = await startLocalExpressServer({
       facilitatorUrl: facilitator.baseUrl,
     });
-    closeSeller = seller.close;
+    onTestFinished(seller.close);
 
     const result = await runSuccessPathCheck({
       target: `${seller.baseUrl}/protected`,
@@ -84,13 +51,16 @@ describe("runSuccessPathCheck", () => {
       });
 
     const result = await runSuccessPathCheck({
-      target: "http://localhost:4123/protected",
+      target,
       payment: {
         mode: "mock",
         ready: true,
         missing: [],
       },
-      paymentRequired: validPaymentRequired,
+      paymentRequired: buildLocalMockPaymentRequired(
+        target,
+        "http://localhost:4000",
+      ),
       fetchImpl,
     });
 
