@@ -20,8 +20,8 @@ importers:
         specifier: ^2.34.0
         version: 2.34.0(ethers@6.16.0)(express@5.3.0)(typescript@6.0.3)
       '@x402/fetch':
-        specifier: ^2.34.0
-        version: 2.34.0
+        specifier: ^2.35.0
+        version: 2.35.0
       express:
         specifier: ^5.3.0
         version: 5.3.0
@@ -676,6 +676,9 @@ packages:
   '@x402/core@2.34.0':
     resolution: {integrity: sha512-4cOv3NfmNOpiLVMY5H8EYPFOI6OXKds0DMZNlJX5jKkkO+352EoZjyUhsxMqTE0zXa5AQsFhby/a37o5gFJbtg==}
 
+  '@x402/core@2.35.0':
+    resolution: {integrity: sha512-fvA+vvC+1d5cFoWyq8L0ZFe7iO/jjsqC39u7oLRN2MXDVggoCzi1kOaKaMvjFMXUcxfctnqJb3LgwD4nblttCw==}
+
   '@x402/express@2.34.0':
     resolution: {integrity: sha512-vC836pyplX1FFGkb3jNeNHx3eboy5Sh1bw055TGEB3TwvOjDrf9aiKCAhUXAHYPMhUZNDWPViLmy9FAzjgfIgw==}
     peerDependencies:
@@ -688,8 +691,8 @@ packages:
   '@x402/extensions@2.34.0':
     resolution: {integrity: sha512-pNRYp9BYZtYblXpFKPRdk3K4zV3joNT/4wI2XVSvJsa+eVv9TXtMw7+WwK6Pk1IeqYx10QqxHn41B3xfu72Czg==}
 
-  '@x402/fetch@2.34.0':
-    resolution: {integrity: sha512-K1aChKjKssj8Zhv3LqH7sER2BiYScHecd3qrSROEO5bXBWPO1566vGc585n6Q+G/nvXhuqI2GgVkAuA3onhUkQ==}
+  '@x402/fetch@2.35.0':
+    resolution: {integrity: sha512-VUWLdyNaSL6ZUIV3hrcoG70tb+V56EfGAeFkqPCkneqkd+trzL+hFPkKfxKP9gJrZrMX4zGCm2aQ53to9rUg+Q==}
 
   abitype@1.2.3:
     resolution: {integrity: sha512-Ofer5QUnuUdTFsBRwARMoWKOH1ND5ehwYhJ3OJ/BQO+StkwQjHw0XyVh4vDttzHB7QOFhPHa/o413PJ82gU/Tg==}
@@ -2535,6 +2538,10 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
+  '@x402/core@2.35.0':
+    dependencies:
+      zod: 4.6.7
+
   '@x402/express@2.34.0(ethers@6.16.0)(express@5.3.0)(typescript@6.0.3)':
     dependencies:
       '@x402/core': 2.34.0
@@ -2567,9 +2574,9 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/fetch@2.34.0':
+  '@x402/fetch@2.35.0':
     dependencies:
-      '@x402/core': 2.34.0
+      '@x402/core': 2.35.0
 
   abitype@1.2.3(typescript@6.0.3)(zod@4.6.7):
     optionalDependencies:
